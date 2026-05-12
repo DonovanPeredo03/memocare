@@ -53,19 +53,39 @@ El proyecto fue desarrollado utilizando Flutter y Dart como parte de un proyecto
 
 ## Asistente MemoCare
 
-*Agregar captura aquí.*
+<img width="410" height="825" alt="image" src="https://github.com/user-attachments/assets/aca847a9-f239-407e-88f7-48d3727b8248" />
 
 ## Emergencia
 
-*Agregar captura aquí.*
+<img width="412" height="825" alt="image" src="https://github.com/user-attachments/assets/ef3fe58d-cf11-4ac2-b465-9c1e96725012" />
 
 ## Familia
 
-*Agregar captura aquí.*
+<img width="408" height="822" alt="image" src="https://github.com/user-attachments/assets/4641b43d-b68e-4413-9b9c-2a7dc018cd8e" />
+
+## Medicamentos
+
+<img width="410" height="822" alt="image" src="https://github.com/user-attachments/assets/0dd9423e-60f3-4240-a761-fe70b710836e" />
+
+## Juegos
+
+<img width="408" height="825" alt="image" src="https://github.com/user-attachments/assets/3654f665-f68d-48ca-ab31-ee2a7d0b0557" />
+
+## Memorama
+
+<img width="410" height="816" alt="image" src="https://github.com/user-attachments/assets/ca7fdd2d-643f-44bc-a6f9-d5c6493c6054" />
+
+## Juego de Familia
+
+<img width="412" height="867" alt="image" src="https://github.com/user-attachments/assets/97a929d2-81a5-4278-8f8d-eaf9b6c7bbd5" />
+
+## Rutinas
+
+<img width="407" height="817" alt="image" src="https://github.com/user-attachments/assets/ca3221ad-7de8-4164-9174-31dec7cd02a9" />
 
 ## Accesibilidad
 
-*Agregar captura aquí.*
+<img width="410" height="821" alt="image" src="https://github.com/user-attachments/assets/da83c19b-56e8-415e-85c3-d3f59c4376d9" />
 
 ---
 
