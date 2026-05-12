@@ -46,11 +46,10 @@ El proyecto fue desarrollado utilizando Flutter y Dart como parte de un proyecto
 ---
 
 # Capturas de la aplicación
-<img width="455" height="902" alt="image" src="https://github.com/user-attachments/assets/f47127f4-75d5-49f0-8e1a-2da9c1509f25" />
 
 ## Pantalla principal
 
-
+<img width="455" height="902" alt="image" src="https://github.com/user-attachments/assets/f47127f4-75d5-49f0-8e1a-2da9c1509f25" />
 
 ## Asistente MemoCare
 
